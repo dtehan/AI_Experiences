@@ -4,7 +4,7 @@ This repository contains a collection of AI experiences, showcasing various appl
 
 In some ways this is a collection of learning expereiences for me, but I hope that others can also find value in exploring these projects and learning from the approaches taken.  The projects range from more technical implementations to more user-facing experiences, providing a broad overview of the possibilities in AI development.
 
-I publish to github under dtehan (personal) and dtehan-td (Teradata) accounts, the dtehan-td account is where I publish projects that are more closely related to Teradata and its ecosystem, while the dtehan account is where I publish projects that are more general in nature.  Some projects may be published under both accounts if they are relevant to both audiences.
+I publish to github under dtehan (Personal projects) and danieltehan_microsoft (Current work) and dtehan-td (Old work) accounts. 
 
 ## Table of Contents
 - [AI Experiences](#ai-experiences)
